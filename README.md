@@ -4,7 +4,7 @@
   <img src="./terminal.svg" alt="Terminal Gastón Bravo" width="100%" />
   <br/><br/>
   
-  <a href="https://www.linkedin.com/in/gaston-bravo-a0bb5125b/" target="_blank">
+  <a href="https://www.linkedin.com/in/gaston-martin-bravo-a0bb5125b/" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:tu-email@ejemplo.com">
