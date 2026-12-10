@@ -1,0 +1,25 @@
+<svg width="850" height="200" viewBox="0 0 850 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="850" height="200" rx="12" fill="#0D1117" />
+  <rect x="0.5" y="0.5" width="849" height="199" rx="11.5" stroke="#30363D" />
+  <defs>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 100) rotate(90) scale(110)">
+      <stop stop-color="#3B82F6" stop-opacity="0.25" />
+      <stop offset="1" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <circle cx="720" cy="100" r="110" fill="url(#glow)" />
+  <circle cx="720" cy="100" r="65" stroke="#3B82F6" stroke-opacity="0.3" stroke-width="1.5" />
+  <circle cx="720" cy="100" r="40" stroke="#60A5FA" stroke-opacity="0.5" stroke-width="1.5" />
+  <line x1="720" y1="100" x2="765" y2="55" stroke="#60A5FA" stroke-width="2" />
+  
+  <text x="45" y="55" fill="#60A5FA" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="1.5">&lt;/&gt; GAME &amp; SOFTWARE DEVELOPER</text>
+  <text x="45" y="102" fill="#F0F6FC" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="800">Gastón Bravo</text>
+  <text x="45" y="132" fill="#8B949E" font-family="system-ui, -apple-system, sans-serif" font-size="16">Desarrollo de videojuegos, simulación y automatización con IA</text>
+  
+  <rect x="45" y="152" width="135" height="26" rx="13" fill="#161B22" stroke="#30363D" />
+  <circle cx="62" cy="165" r="4" fill="#3FB950" />
+  <text x="74" y="169" fill="#C9D1D9" font-family="monospace" font-size="12">open to work</text>
+  
+  <rect x="192" y="152" width="185" height="26" rx="13" fill="#161B22" stroke="#30363D" />
+  <text x="208" y="169" fill="#C9D1D9" font-family="monospace" font-size="12">📍 Buenos Aires, AR</text>
+</svg>
